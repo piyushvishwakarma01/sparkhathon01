@@ -81,15 +81,3 @@ Focused on tech products like smartphones, tablets, and laptops
 | Automated price decisions    | Smarter decision-making        |
 
 ---
-
-## 👥 Team/Collaborators
-
-HARDIK KANNNOJIA-https://github.com/hard-i-k
-VAIBHAV JOSHI-https://github.com/vaibhavjoshi5
-PIYUSH VISHWAKARMA-https://github.com/piyushvishwakarma01
-SUDEEP GUPTA-https://github.com/Sudeep-Gupta04
-
-
----
-
-This project is submitted for Walmart Sparkathon 2025.
